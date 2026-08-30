@@ -29,7 +29,7 @@ Spring Boot + Spring AI + PgVector,前后端分离,独立全栈开发
 
 📫 联系
 
-- 📧 Email:2488805996@qq.com】
+- 📧 Email:2488805996@qq.com
 
 ---
 

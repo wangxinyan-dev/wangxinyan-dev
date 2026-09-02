@@ -13,7 +13,7 @@ Java 后端开发 · AI 应用方向(LLM / RAG)
 | 后端       | Java 17 · Spring Boot 3 · Spring AI · Spring Security · MyBatis-Plus · Caffeine |
 | 中间件     | Redis · Redisson · RabbitMQ / Kafka · ShardingSphere         |
 | AI / LLM   | RAG · PgVector · Embedding · Function Calling · SSE · Prompt Engineering |
-| 前端       | Vue 3 · Element Plus · Vite · Axios · ECharts                |
+| 前端       | Vue 3 · Element Plus · Vite · Axios               |
 | 数据与工程 | MySQL · PostgreSQL · Docker Compose · Git                    |
 
 🚀 项目
@@ -23,7 +23,7 @@ Java 后端开发 · AI 应用方向(LLM / RAG)
 Spring Boot 3.5 + ShardingSphere + Redis + Kafka + Redisson + Resilience4j,黑马点评重构改造
 
 - 分片倾斜改造:雪花 ID 分片键低熵导致 4 片利用率仅 50%,改 `MOD→HASH_MOD` 后实测 `[0,49938,50062,0] →` [246,240,282,232],利用率 100%
-- Outbox 事务消息:Redis Lua 原子预扣名额 + 报名单/Outbox 同事务落库 + 指数退避重试,Kafka 宕机报名不丢(容器级故障演练验证)
+- Outbox 事务消息:Redis Lua 原子预扣名额 + 报名单/Outbox 同事务落库 + 指数退避重试,Kafka 宕机报名不丢
 - 熔断降级与可观测:Redis 击落走 DB 直读兜底(Resilience4j `@CircuitBreaker`),Micrometer + Prometheus 全链路埋点
 - 多级缓存与失效广播:Caffeine→Redis→DB 三级缓存,布隆防穿透、Redisson 互斥锁防击穿、跨实例 Kafka 失效广播
 
